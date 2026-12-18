@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.pi/
+node_modules/
+package.json
+package-lock.json
+data/
